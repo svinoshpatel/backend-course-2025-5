@@ -1,6 +1,7 @@
 const { program } = require('commander');
 const http = require('http');
 const fs = require('fs');
+const fsPromises = require('fs').promises;
 const path = require('path');
 
 program
